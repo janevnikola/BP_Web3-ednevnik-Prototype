@@ -1,0 +1,95 @@
+.wrapper {
+    background-color: #5CCCD2; 
+
+    font-family: sans-serif;
+  }
+
+
+.headerTitle {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+
+
+  .inlineLinks{
+    background-color:#147176 ;
+    text-align: center;
+    display: flex;
+    display:flex;
+    flex-direction: row;
+    justify-content:center;
+    padding: 10px;
+  }
+
+  .inlineLinks .inlineLink{
+margin: 20px;
+font-size: medium;
+font-weight: bold;
+    color: #ffffff;
+text-decoration: none;
+  }
+
+  .mainContainer{
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+  .mainContainer{
+     display:flex;
+     gap: 40px; 
+     padding: 20px
+  }
+
+  .mainContainer .section{
+    flex: 1.2;
+  }
+
+  .focusedAssignContainer{
+    background-color: #ffffff;
+    text-align: center;
+  
+  }
+  .focusedAssignContainer .modalContent{
+  
+      max-width: 500px;
+      margin: 50px;
+      padding: 30px;
+      background: "#ffffff";
+      border-radius: 10px;
+      border: 2px solid black;
+    }
+  
+    .focusedAssignContainer .modalContent h2{
+      margin-bottom: 20px;
+      color: "#333" ;
+    }
+
+    .inputGroup{
+      margin: 20px 0; 
+    }
+    .inputGroup label{
+      display: block;
+       margin-bottom: 8px;
+    }
+    .inputGroup label{
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    .modalActions{
+      display: flex;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+
+
+    .modalActions button{
+      padding: 10px 20px;
+      background: "#ccc";
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }

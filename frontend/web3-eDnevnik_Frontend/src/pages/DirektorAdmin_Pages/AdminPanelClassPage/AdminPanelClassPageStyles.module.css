@@ -1,0 +1,158 @@
+.adminWrapper {
+    background-color: #5CCCD2; 
+   
+   
+    font-family: sans-serif;
+  }
+ 
+
+.inlineLinks{
+    background-color:#147176 ;
+    text-align: center;
+    display: flex;
+    display:flex;
+    flex-direction: row;
+    justify-content:center;
+    padding: 10px;
+  }
+
+  .inlineLinks .inlineLink{
+margin: 20px;
+font-size: medium;
+
+    color: #ffffff;
+text-decoration: none;
+  }
+
+.inlineLink:hover {
+    opacity: 0.8;
+}
+
+
+.mainContainer {
+   margin: 20px;
+}
+
+.headerTitle {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+
+/* Toolbar со копчиња */
+.toolbar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 25px;
+}
+
+.actionButtons {
+    display: flex;
+    gap: 15px;
+}
+
+.mainBtn {
+    background-color: white;
+    border: 1px solid #000;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 2px 2px 0px #000;
+    transition: all 0.1s;
+}
+
+.mainBtn:active {
+    box-shadow: 0px 0px 0px #000;
+    transform: translate(2px, 2px);
+}
+
+.classCard {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 4px;
+}
+
+.classHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px dashed #000;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.classInfo {
+    display: flex;
+    gap: 40px;
+    font-size: 1.1rem;
+}
+
+.linkGroup {
+    display: flex;
+    gap: 20px;
+}
+
+.submitClassForm{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 25px;
+}
+.submitClassForm select{
+    width: 200px;
+    margin: 10px;
+    text-align: center;
+    height: 50px;
+}
+.modalActions button{
+    padding: 20px;
+    margin: 20px;
+}
+.linkGroup span {
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.sectionTitle {
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin: 20px 0 10px 0;
+}
+
+.infoGrid {
+    display: grid;
+    grid-template-columns: 1.5fr 1.5fr 2.5fr 1fr 2fr 2fr;
+    gap: 10px;
+    padding: 8px 0;
+    align-items: center;
+}
+
+.gridHeader {
+    font-weight: bold;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+    font-size: 0.85rem;
+    text-transform: capitalize;
+}
+
+.buttons {
+    grid-column: span 3;
+    text-align: right;
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+    color: #000;
+}
+
+.removeStudent {
+    color: #000;
+    font-size: 0.8rem;
+    text-decoration: underline;
+    cursor: pointer;
+    white-space: nowrap;
+}

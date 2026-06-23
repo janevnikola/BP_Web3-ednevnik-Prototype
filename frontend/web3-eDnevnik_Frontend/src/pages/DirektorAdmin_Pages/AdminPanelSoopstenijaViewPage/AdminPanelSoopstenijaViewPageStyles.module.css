@@ -1,0 +1,111 @@
+.wrapper {
+    min-height: 100vh;
+    background-color: #f0f2f5; 
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  
+  .pageHeader {
+    margin-bottom: 30px;
+    border-bottom: 3px solid #000;
+    padding-bottom: 10px;
+  }
+  
+  .pageHeader h1 {
+    text-transform: uppercase;
+    font-weight: 900;
+    margin: 0;
+  }
+  
+ 
+  .feed {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .feedCard {
+    background: #fff;
+    border: 2px solid #3498db; 
+    padding: 25px;
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+  }
+  
+  .feedCard:hover {
+    transform: translateY(-3px);
+  }
+  
+ 
+  .cardHeader {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .avatarPlaceholder {
+    width: 50px;
+    height: 50px;
+    background-color: #dcdcdc; 
+    border-radius: 50%;
+  }
+  
+  .authorInfo {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .authorName {
+    font-weight: 800;
+    font-size: 1.1rem;
+  }
+  
+  .postDate {
+    font-size: 0.8rem;
+    color: #888;
+  }
+  
+
+  .cardBody {
+    margin-bottom: 15px;
+  }
+  
+  .postTitle {
+    font-size: 1.2rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+    color: #2c3e50;
+  }
+  
+  .postContent {
+    font-weight: 700; 
+    line-height: 1.5;
+    color: #000;
+    margin: 0;
+  }
+  
+  .cardFooter {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .statusTag {
+    background: #e8f4fd;
+    color: #3498db;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 4px;
+  }
+  
+  .loader, .emptyFeed {
+    text-align: center;
+    margin-top: 50px;
+    font-weight: bold;
+  }

@@ -1,0 +1,81 @@
+.createPostCard {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid #00a8e8;
+  }
+  
+  .createPostCard h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1.1rem;
+  }
+  
+  .inputNaslov {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+  
+  .textareaSodrzina {
+    width: 100%;
+    padding: 12px;
+    min-height: 120px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    resize: vertical;
+    box-sizing: border-box;
+  }
+  
+  .buttonWrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+  }
+  
+  .submitBtn {
+    background-color: #00a8e8;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+  
+  }
+  .tabItem {
+    margin: 10px;
+    font-size: 20px;
+    text-decoration: none;
+    color: #000000;
+  }
+  .tabActive{
+    margin: 10px;
+    font-size: 20px;
+    text-decoration: none;
+    background-color: #00a8e8;
+    color:#ffffff;
+  }
+  
+  .submitBtn:hover {
+    background-color: #0086b9;
+  }
+  
+  .submitBtn:disabled {
+    background-color: #ccc;
+  }
+  
+  .errorText {
+    color: #d32f2f;
+    font-size: 0.85rem;
+    margin-top: 5px;
+  }

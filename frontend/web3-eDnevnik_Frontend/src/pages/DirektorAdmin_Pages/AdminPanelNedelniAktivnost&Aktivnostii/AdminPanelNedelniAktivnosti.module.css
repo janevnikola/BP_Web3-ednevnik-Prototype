@@ -1,0 +1,251 @@
+.adminWrapper {
+    background-color: #5CCCD2;
+    min-height: 100vh;
+}
+
+.inlineLinks {
+    background-color: #08676B;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.inlineLink {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.mainContainer {
+    width: 95%;
+    margin: 20px auto;
+}
+
+.headerTitle {
+    text-align: center;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.mainBtn {
+    background-color: white;
+    border: 2px solid black;
+    padding: 10px 20px;
+    font-weight: 800;
+    box-shadow: 4px 4px 0px black;
+    cursor: pointer;
+}
+
+.contentSplit {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+}
+
+.columnSection {
+    background-color: #D9D9D9; 
+    border: 2px solid black;
+    padding: 20px;
+    min-height: 70vh;
+    box-shadow: 6px 6px 0px black;
+}
+
+.columnTitle {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Стил за картичките со планови */
+.planCard {
+    background: white;
+    border: 1px solid black;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.planHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed #000;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+
+.activityCard {
+    background: white;
+    border: 1px solid black;
+    padding: 12px;
+    margin-bottom: 10px;
+    transition: 0.2s;
+}
+
+.activityMain {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.aktTitle {
+    font-weight: 800;
+    text-decoration: underline;
+}
+
+.aktDayTag {
+    background: #08676B;
+    color: white;
+    padding: 2px 8px;
+    font-size: 0.75rem;
+    border-radius: 4px;
+}
+
+.aktDescription {
+    font-size: 0.85rem;
+    color: #444;
+    margin: 0;
+}
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    background: #D9D9D9; 
+    padding: 30px;
+    border: 3px solid black;
+    box-shadow: 10px 10px 0px black;
+    width: 400px;
+}
+
+.modalTitle {
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.inputGroup {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.inputGroup label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.inputGroup input, .inputGroup textarea, .inputGroup select {
+    padding: 10px;
+    border: 2px solid black;
+    font-family: inherit;
+    font-weight: bold;
+}
+
+.modalActions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.saveBtn {
+    background: #08676B;
+    color: white;
+    border: 2px solid black;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 4px 4px 0px black;
+}
+
+.cancelBtn {
+    background: #ff5e5e;
+    color: white;
+    border: 2px solid black;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 4px 4px 0px black;
+}
+.addAktToPlanBtn {
+    margin-top: 15px;
+    width: 100%;
+    background-color: #fff;
+    border: 1px dashed black;
+    padding: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.addAktToPlanBtn:hover {
+    background-color: #08676B;
+    color: white;
+    border-style: solid;
+}
+
+.miniActivity {
+    background: #f9f9f9;
+    padding: 5px 10px;
+    border-left: 3px solid #08676B;
+    margin-bottom: 5px;
+    font-size: 0.85rem;
+}
+.libraryCard {
+    background: white;
+    border: 1px solid black;
+    margin-bottom: 10px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.libraryTopRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.libraryTitle {
+    font-weight: bold;
+    text-decoration: underline; /* */
+    font-size: 1.1rem;
+}
+
+.dayBadge {
+    background-color: #08676B; 
+    color: white;
+    padding: 3px 12px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.libraryDesc {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 0;
+}

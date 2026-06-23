@@ -1,0 +1,119 @@
+/* Основни стилови */
+.pageContainer {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    font-family: sans-serif;
+  }
+  
+  .contentWrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  
+ 
+  .pageHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  
+  .pageHeader h1 {
+    margin: 0;
+    color: #2d3436;
+    font-size: 24px;
+  }
+  
+  .pageHeader p {
+    color: #636e72;
+    margin: 5px 0 0 0;
+  }
+  
+  .statsBadge {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid #dfe6e9;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  
+  
+  .tableContainer {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border: 1px solid #dfe6e9;
+  }
+  
+  .attendanceTable {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+  
+  .attendanceTable th {
+    background-color: #2d3436;
+    color: white;
+    padding: 15px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  .attendanceTable td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f2f6;
+    color: #2d3436;
+  }
+  
+  .attendanceTable tr:hover {
+    background-color: #f1f7ff;
+  }
+  
+  
+  .studentName {
+    font-weight: bold;
+    border-right: 1px solid #f1f2f6;
+  }
+  
+  .classInfo {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .classNumber {
+    color: #0984e3;
+    font-weight: bold;
+  }
+  
+  .dayName {
+    font-size: 11px;
+    color: #b2bec3;
+  }
+  
+
+  .statusPill {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+  }
+  
+
+  
+  .noteCell {
+    font-style: italic;
+    color: #636e72;
+    font-size: 13px;
+  }
+  
+
+  .loadingState, .errorState {
+    text-align: center;
+    padding: 50px;
+    font-size: 18px;
+    color: #636e72;
+  }

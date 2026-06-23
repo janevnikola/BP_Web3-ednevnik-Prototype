@@ -1,0 +1,156 @@
+.adminWrapper {
+    background-color: #5CCCD2; 
+   
+   
+    font-family: sans-serif;
+  }
+  
+  .headerTitle {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  .inlineLinks{
+    background-color:#147176 ;
+    text-align: center;
+    display: flex;
+    display:flex;
+    flex-direction: row;
+    justify-content:center;
+    padding: 10px;
+  }
+
+  .inlineLinks .inlineLink{
+margin: 20px;
+font-size: medium;
+font-weight: bold;
+    color: #ffffff;
+text-decoration: none;
+  }
+  
+  .topBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+ 
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .tabControls {
+    background-color: white;
+    padding: 5px;
+    display: flex;
+    gap: 10px;
+    width: 80%;
+  }
+  
+  .tabActive {
+    background-color: #ff9999; 
+    padding: 5px 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .tabInactive {
+    background-color: #e0e0e0;
+    padding: 5px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+  }
+  
+  .createUserBtn {
+    background-color: white;
+    padding: 8px 20px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .dashboardGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    background-color: white;
+    margin: 20px;
+  }
+  
+.toggleActivation{
+  background-color: #147176;
+  padding: 10px;
+  color: #ffffff;
+}
+.toggleActivation:hover{
+  cursor: pointer;
+}
+.addLink{
+  padding: 10px;
+  background-color: rgb(212, 0, 255);
+  text-decoration: none;
+  margin: 5px;
+  color: #ffffff;
+  border: 2px solid black;
+}
+
+.selectWrapper{
+ display: flex;
+ flex-direction: row;
+ justify-content: center;
+ background-color: #147176;
+ padding: 10px;
+}
+.selectWrapper .selectText{
+  padding: 5px;
+  color: #ffffff;
+}
+  .dataCard {
+  
+    padding: 20px;
+    min-height: 250px;
+  }
+  
+  .cardTitle {
+    margin-top: 0;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+  }
+  
+  .dataTable {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .dataTable th {
+    text-align: left;
+    padding-bottom: 10px;
+    font-size: 0.9rem;
+  }
+  
+  .dataTable td {
+    padding: 8px 0;
+    font-size: 0.9rem;
+  }
+  
+  .actionBtn {
+    background: none;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px;
+    margin-right: 10px;
+  }
+  
+  .deleteBtn {
+    margin-left: 10px;
+    border: 2px solid black;
+    background-color: #ff9999;
+  }
+  
+  /* Респонзивност */
+  @media (max-width: 900px) {
+    .dashboardGrid {
+      grid-template-columns: 1fr;
+    }
+  }

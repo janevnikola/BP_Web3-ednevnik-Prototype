@@ -1,0 +1,41 @@
+*{
+    border: none;
+}
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+  
+  .addCard {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  }
+  
+  .inputGroup {
+    margin-bottom: 20px;
+  }
+  
+  .inputGroup label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+  }
+  
+  .inputGroup input, .inputGroup select, .inputGroup textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+  }
+  
+  .backBtn {
+    margin-bottom: 15px;
+    background: none;
+    border: none;
+    color: #00a8e8;
+    cursor: pointer;
+    font-weight: bold;
+  }

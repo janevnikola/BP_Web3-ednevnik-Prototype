@@ -1,0 +1,102 @@
+.wrapper {
+    background-color: #5CCCD2; 
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.contentContainer {
+    background-color: #D9D9D9; 
+    width: 85%;
+    margin: 40px auto;
+    padding: 30px;
+    border: 2px solid #555;
+    min-height: 70vh;
+}
+
+.title {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.dates {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.weeklyTable {
+    width: 80%;
+    margin: 0 auto;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+.weeklyTable th, .weeklyTable td {
+    border: 1px solid #000;
+    width: 16.66%;
+    height: 80px;
+    vertical-align: top;
+    padding: 10px;
+    text-align: center;
+}
+
+.weeklyTable th {
+    background-color: #fff;
+    font-weight: bold;
+}
+
+.activityBox {
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.activityBox strong {
+    display: block;
+    margin-bottom: 5px;
+    text-decoration: underline;
+}
+
+
+.loaderContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+
+.backBtn {
+    background: none;
+    border: 2px solid #000;
+    padding: 8px 15px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #fff;
+    margin-bottom: 20px;
+    box-shadow: 3px 3px 0px #000;
+    transition: 0.2s;
+}
+
+.backBtn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0px #000;
+}
+
+.backBtn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0px #000;
+}
+.tabItem {
+    margin: 10px;
+    font-size: 20px;
+    text-decoration: none;
+    color: #000000;
+  }
+  .tabActive{
+    margin: 10px;
+    font-size: 20px;
+    text-decoration: none;
+    background-color: #00a8e8;
+    color:#ffffff;
+  }

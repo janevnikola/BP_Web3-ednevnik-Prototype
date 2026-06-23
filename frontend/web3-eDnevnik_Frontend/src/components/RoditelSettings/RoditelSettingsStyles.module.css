@@ -1,0 +1,12 @@
+.metamuskSettings{
+    background-color: rgb(207, 193, 193);
+    border: 2px solid black;
+    display: inline-block;
+    
+    width: 50%;
+    margin: 25px;
+    padding: 25px;
+}
+.heading{
+    text-align: center;
+}
