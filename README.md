@@ -1,0 +1,1 @@
+Project domain: https://develop.finki.ukim.mk/projects/web3-ednevnik
