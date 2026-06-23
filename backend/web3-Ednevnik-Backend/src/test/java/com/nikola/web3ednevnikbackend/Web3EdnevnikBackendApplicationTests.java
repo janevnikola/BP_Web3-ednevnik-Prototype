@@ -1,0 +1,13 @@
+package com.nikola.web3ednevnikbackend;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class Web3EdnevnikBackendApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
